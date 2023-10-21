@@ -1,0 +1,13 @@
+node_modules/
+.parcel-cache/
+dist/
+.env
+.env.*
+*.local
+*.log
+*.pem
+*.key
+.aws/
+.codex/
+.agents/
+.DS_Store
