@@ -1,12 +1,13 @@
 import React from "react";
 import { DarkModeProvider } from "./context/DarkModeContext";
 import AppLayout from "./ui/AppLayout";
+import Practice from "./pages/Practice";
 
 function App() {
   return (
     <DarkModeProvider>
       <AppLayout>
-        <h1>React practice</h1>
+        <Practice />
       </AppLayout>
     </DarkModeProvider>
   );
